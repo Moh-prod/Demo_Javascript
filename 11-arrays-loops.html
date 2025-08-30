@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+   
+    <title>Arrays and Loops</title>
+</head>
+<body>
+    
+    <script>
+       /*const myArray = [10, 15, 65, 20, 30, 40, 50, 60]
+       console.log("Original Array:", myArray);
+       myArray.push(70);
+       console.log("After Push:", myArray);
+       myArray.splice(2, 3);
+       console.log("After Splice:", myArray);
+
+       let i = 1
+       while(i <= 5) {
+        console.log(i)
+        i+= 1
+       }*/
+            
+
+
+/*
+       function getLastValue(array) {
+         let lastIndex = array.length - 1;
+         console.log(array[lastIndex]);
+       }
+       let nums = [10, 20, 30, 45, 2 , 12];
+       nums[2] = 99;
+       
+       getLastValue(nums);
+       let greet = ['Hi', 'hello', 'are', 'you', 'fine'];
+        getLastValue(greet);
+
+        function arraySwap(array) {
+            let temp = array[0];
+            array[0] = array[array.length - 1];
+            array[array.length - 1] = temp;
+            return array;
+        }
+        let arr = [45, 12, 4, 5];
+        console.log(arraySwap(arr)); // Affiche [5, 12, 4, 45]
+        let swap = ['bonjour', 'salut', 'hello', 'good']
+        console.log(arraySwap(swap))
+        function addOne(array) {
+            let newArray = []
+        for (let i = 0; i < array.length; i++) {
+            
+            newArray.push(array[i] + 1)
+            
+        }
+        console.log(newArray)
+        
+        }
+        let number = [-2, -1, 0, 99, 5]
+        addOne(number)
+
+        function addNum(array, num) {
+            newArray = []
+            for (let i = 0; i < array.length; i++) {
+            newArray.push(array[i] + num)            
+        }
+        console.log(newArray)
+        }
+        
+        let numbe = [-2, -1, 0, 99, 5]
+        addNum(numbe, 4)*/
+
+        /*function addArrays(array1, array2) {
+            const newArray = [] 
+            for (let i = 0; i < array1.length && i < array2.length; i++) {
+                newArray.push(array1[i] + array2[i])
+            }
+            console.log(newArray)
+        }
+        let numero1 = [-2, -1, 0, 9, 5, 99, 26]
+        let numero2 = [6, 4, 9, 9, 5]
+        addArrays(numero1, numero2)
+
+        function countPositive(nums) {
+            let count = 0
+             for (let i = 0; i < nums.length; i++){
+                if (nums[i] > 0) {
+                    count += 1
+                } 
+             } 
+             console.log(count)
+        }
+        countPositive(numero1)
+
+        function minMax(nums) {
+            let max = 0
+            let min = 0
+            for (let i = 0; i < nums.length; i++){
+                if (nums[i] > max){
+                    max = nums[i]
+                   
+                } else if(nums[i] < min){
+                     min = nums[i]
+                }
+                
+            }
+            console.log(`min:${min}, max:${max}`)
+        }
+
+        minMax(numero1)
+
+        function countWords(words) {
+            const counts = {};
+            for (let i = 0; i < words.length; i++) {
+                const word = words[i];
+                if (counts[word]) {
+                    counts[word] += 1;
+                } else {
+                    counts[word] = 1;
+                }
+            }
+            return counts;
+        }
+
+        // Exemple d'utilisation :
+        const wordList = ['salut', 'bonjour', 'salut', 'hello', 'bonjour', 'salut'];
+        console.log(countWords(wordList)); // { salut: 3, bonjour: 2, hello: 1 }
+        */
+        /*
+        const array3 = [1, 2, 3]
+        const array4 = array3.slice()
+        array4.push(4)
+        console.log(array3)
+        console.log(array4)
+        
+       
+        const array5 = [1, 2, 3]
+
+
+        function removeEgg(foods) {
+            const removed = []
+            let skipped = 0
+            const reversed = foods.slice().reverse()
+            for(let i = 0; i < foods.length; i++){
+                if (reversed[i] === 'egg' && skipped < 2) {
+                    skipped += 1
+                    continue
+                } else{
+                    removed.push(reversed[i])
+                }
+                
+            }
+            removed.reverse()
+            console.log(removed)
+            console.log(foods)
+        }
+        removeEgg(['egg', 'apple', 'egg', 'egg', 'ham', 'chikken'])
+     
+
+        for(let i = 1; i <= 20; i++){
+            if(i % 3 === 0){
+                console.log('Fizz')
+            } else if(i % 5 === 0){
+                console.log('Buzz')
+            } else if(i % 3 === 0 && i % 5 === 0){
+                console.log('FizzBuzz')
+            } else{
+                console.log(i)
+            }
+            
+        }
+
+        */
+
+        function findIndex(array, word) {
+            for (let i = 0; i < array.length; i++) {
+                if (array[i] === word) {
+                    return i;
+                }
+            }
+            return -1;
+        }
+
+        function unique(array) {
+            let final = [];
+            for (let i = 0; i < array.length; i++) {
+                if (findIndex(final, array[i]) === -1) {
+                    final.push(array[i]);
+                }
+            }
+            console.log(final);
+        }
+        unique(['green', 'red', 'blue', 'red', 'green']);
+    </script>
+</body>
+</html>

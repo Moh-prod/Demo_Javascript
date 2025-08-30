@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <input placeholder="Name" 
+    class="js-name"
+    onkeydown="if (event.key === 'Enter') {
+        result();
+    }"
+    onkeyup="result();">
+    <button onclick="
+    result();
+    ">Submit</button>
+    <p class="result-name"></p>
+    <script>
+        function result() {
+            inputElement = document.querySelector('.js-name')
+            output = inputElement.value
+            document.querySelector('.result-name').innerHTML = (`Your name is:${output}`)
+        }
+    </script>
+</body>
+</html>

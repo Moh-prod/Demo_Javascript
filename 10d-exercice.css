@@ -1,0 +1,14 @@
+.js-gaming{
+            padding: 15px 20px;
+            font-size: 15px;
+            border-radius: 10px;
+            border: none;
+            background-color: rgb(230, 230, 230);
+            color: black;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        .is-gaming{
+            background-color: black;
+            color: white;
+        }

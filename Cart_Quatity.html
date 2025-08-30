@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Variable</title>
+</head>
+<body>
+    <button onclick="
+        console.log(`Cart quatity: ${CartQuantity}`);
+        ">Show quantity</button>
+        <button onclick="
+        if (CartQuantity + 1 > 10)
+            alert('The cart is full')
+        else
+            CartQuantity += 1
+            console.log(`Cart quatity: ${CartQuantity}`);
+        ">Add to Cart</button>
+        <button onclick="
+        if ((CartQuantity + 2) > 10)
+            console.log('The cart is full')
+        else
+            CartQuantity += 2
+            console.log(`Cart quatity: ${CartQuantity}`);
+        ">+2</button>
+        <button onclick="
+        if ((CartQuantity + 3) > 10)
+            alert('The cart is full')
+        else
+            CartQuantity += 3
+            console.log(`Cart quatity: ${CartQuantity}`);
+        ">+3</button>
+        <button onclick="
+        if ((CartQuantity - 2) < 0)
+            alert('Not enough item in the cart')
+        else
+            CartQuantity -= 2
+            console.log(`Cart quatity: ${CartQuantity}`);
+        ">-2</button>
+        <button onclick="
+        if ((CartQuantity - 3) < 0)
+            console.log('Not enough item in the cart')
+        else
+            CartQuantity -= 3
+            console.log(`Cart quatity: ${CartQuantity}`);
+        ">-3</button>
+         <button onclick="
+         if ((CartQuantity + 4) > 10)
+            console.log('The cart is full')
+        else
+            CartQuantity += 4
+            console.log(`Cart quatity: ${CartQuantity}`);
+        ">+4</button>
+         <button onclick="
+         if ((CartQuantity + 5) > 10)
+            console.log('The cart is full')
+           
+        else
+            CartQuantity += 5
+            console.log(`Cart quatity: ${CartQuantity}`);
+        ">+5</button>
+         <button onclick="
+         if ((CartQuantity - 1) < 0)
+            console.log('Not enough item in the cart')
+        CartQuantity -= 1
+        console.log(`Cart quatity: ${CartQuantity}`);
+        ">Remove from cart</button>
+        <button onclick="
+        CartQuantity = 0;
+        console.log('Cart was reset')
+        console.log(`Cart quatity: ${CartQuantity}`);
+        ">Reset Cart</button>
+       
+    <script>
+        let CartQuantity = 0;
+         let name = 'Mohamed'
+        console.log(`My name is ${name}`)
+        let cost = 5 + 3 + 9
+        const pro = cost * 0.1
+        console.log( `The tax of food is $${pro}`)
+         console.log( `The cost of food is $${cost}`)
+         console.log( `The total cost of food is $${cost + pro}`)
+    </script>
+</body>
+</html>

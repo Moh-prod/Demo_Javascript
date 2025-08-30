@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="10-rock-paper-scissor.css">
+
+</head>
+<body>
+  <p class="title">Rock Paper Scissors</p>
+
+    <button onclick="
+    playGame('Rock')
+    "
+    class="move-button"
+    ><img src="Rock Paper Scissors_files/rock-emoji.png" class="move-icon" ></button>
+  <button onclick="
+    playGame('Paper')
+    "
+    class="move-button"
+    ><img src="Rock Paper Scissors_files/paper-emoji.png" class="move-icon"></button>
+
+  <button onclick="
+    playGame('Scissors')
+    "
+    class="move-button"
+    ><img src="Rock Paper Scissors_files/scissors-emoji.png" class="move-icon"></button>
+
+    <p class="js-result result"></p>
+    <p class="js-moves">
+      You
+      <img src="Paper-emoli_files/rock-emoji.png" 
+      class="move-icon">
+      <img src="Paper-emoli_files/scissors-emoji.png" 
+      class="move-icon">
+      Computer
+    </p>
+    <p class="js-score score"></p>
+
+  <button onclick="
+  score.losses = 0
+  score.wins = 0
+  score.ties = 0
+  localStorage.removeItem('score')
+  updateScore();
+
+  
+  "
+  class="reset-score"
+  >Reset Score</button>
+
+  <script src="10-rock-paper-scissor.js"></script>
+</body>
+
+</html>

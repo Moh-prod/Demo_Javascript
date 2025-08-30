@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM projects</title>
+    <style>
+        body {
+            font-family: Arial;
+
+        }
+
+        .js-button{
+            border: none;
+            background-color: black;
+            color: white;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 15px;
+            padding-right: 15px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-bottom: 30px;
+        }
+        .is-subscribed{
+            background-color: rgb(240, 240, 240);
+            color: black;
+        }
+        .js-cost-input {
+            font-size: 15px;
+            padding: 10px;
+        }
+        .calculate-button {
+            background-color: green;
+            color: white;
+            font-size: 15px;
+            border: none;
+            padding: 12px 15px;
+            cursor: pointer;
+        }
+        .error-cost{
+            color: red;
+        }
+        
+    </style>
+</head>
+<body>
+   <p>Youtube Subscribe Button</p>
+   <button onclick="
+   Subscribe();
+   "class="js-subscribe js-button">
+    Subscribe</button>
+    
+    <p>Amazon Shipping Calculator</p>
+    <input placeholder="Cost of order"
+    class="cost-input js-cost-input" onkeydown="
+    //console.log(event.key)
+    costKeydown(event);
+    ">
+    <button onclick="
+    calculateTotal();
+    " class="calculate-button">Calculate</button>
+    <p class="total-cost"></p>
+    <script>
+
+        function costKeydown(event) {
+            if (event.key === 'Enter') {
+                calculateTotal();
+            }
+        }
+
+
+        function calculateTotal() {
+            const inputElement = document.querySelector('.cost-input')
+            let cost = Number(inputElement.value)
+            const element1 = document.querySelector('.total-cost')
+            if (cost < 0) {
+                element1.innerHTML = 'Error: cost cannot be less than $0'
+                element1.classList.add('error-cost')
+                //element1.classList.remove('error-cost')
+            } else if (cost < 40) {
+                element1.classList.remove('error-cost')
+                cost += 10;
+                document.querySelector('.total-cost')
+                .innerHTML = `$${cost}`;
+            } else if (cost > 40) {
+                element1.classList.remove('error-cost')
+                document.querySelector('.total-cost')
+                .innerHTML = `$${cost}`;
+            }
+        
+
+        }
+
+        function Subscribe() {
+            const buttonElement = document.querySelector('.js-subscribe');
+
+            if (buttonElement.innerText === 'Subscribe') {
+                buttonElement.innerHTML = 'Subscribed';
+                buttonElement.classList.add('is-subscribed')
+            } else {
+                buttonElement.innerHTML = 'Subscribe';
+                buttonElement.classList.remove('is-subscribed')
+            }
+        }
+    </script>
+</body>
+</html>
